@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oP 'case\"length\":return\"max_tokens\".{0,30}' 6263.js)",
+      "Bash(php *)",
+      "Bash(curl -s -c /tmp/sc-dosen-ui.txt -d 'username=dosen001&password=dosen123' http://127.0.0.1:8087/index.php)",
+      "Bash(curl -s -b /tmp/sc-dosen-ui.txt http://127.0.0.1:8087/dosen/dashboard.php)"
+    ]
+  }
+}
